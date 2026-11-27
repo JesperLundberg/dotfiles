@@ -7,4 +7,4 @@ SETUVAR _fisher_jorgebucaran_2F_fisher_files:\x7e/\x2econfig/fish/functions/fish
 SETUVAR _fisher_nickeb96_2F_puffer_2D_fish_files:\x7e/\x2econfig/fish/functions/_puffer_fish_expand_bang\x2efish\x1e\x7e/\x2econfig/fish/functions/_puffer_fish_expand_dots\x2efish\x1e\x7e/\x2econfig/fish/functions/_puffer_fish_expand_lastarg\x2efish\x1e\x7e/\x2econfig/fish/conf\x2ed/puffer_fish_key_bindings\x2efish
 SETUVAR _fisher_plugins:jorgebucaran/fisher\x1enickeb96/puffer\x2dfish
 SETUVAR _fisher_upgraded_to_4_4:\x1d
-SETUVAR --export fish_user_paths:/Users/jesperlundberg/\x2elocal/bin
+SETUVAR --export fish_user_paths:/usr/local/share/dotnet\x1e/Users/jesperlundberg/\x2elocal/bin

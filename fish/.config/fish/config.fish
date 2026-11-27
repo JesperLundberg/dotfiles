@@ -14,8 +14,7 @@ thefuck --alias | source
 
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
-# Added by LM Studio CLI (lms)
-set -gx PATH $PATH /Users/jesperlundberg/.lmstudio/bin
-# End of LM Studio CLI section
+set -gx DOTNET_ROOT /usr/local/share/dotnet
+fish_add_path /usr/local/share/dotnet
 
 export PATH="$HOME/.local/bin:$PATH"
