@@ -22,7 +22,7 @@ function M.setup()
 		snacks.lazygit()
 	end, { desc = "LazyGit" })
 
-	-- Floating terminal (same look as FTerm: centered, 80% size, single border).
+	-- Floating terminal (centered, 80% size, single border).
 	-- Snacks identifies terminals by cmd + cwd + count, so cwd and count are pinned
 	-- to keep exactly one terminal regardless of directory or `[count]<C-t>`.
 	local term_cwd

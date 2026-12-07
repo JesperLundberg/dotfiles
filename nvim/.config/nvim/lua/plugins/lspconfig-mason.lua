@@ -78,7 +78,6 @@ function M.setup()
 		"stylua",
 		"roslyn",
 		"csharpier",
-		"netcoredbg",
 		"bicep-lsp",
 		"prettier",
 		"xmlformatter",
