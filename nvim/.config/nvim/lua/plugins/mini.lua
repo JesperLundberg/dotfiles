@@ -133,6 +133,8 @@ function M.setup()
 
 	-- mini.icons
 	require("mini.icons").setup()
+	-- Plugins like diffview.nvim require nvim-web-devicons for file icons
+	MiniIcons.mock_nvim_web_devicons()
 
 	-- mini.pairs
 	require("mini.pairs").setup()
