@@ -132,9 +132,10 @@ function M.setup()
 	require("mini.ai").setup({ n_lines = 500 })
 
 	-- mini.icons
-	require("mini.icons").setup()
+	local icons = require("mini.icons")
+	icons.setup()
 	-- Plugins like diffview.nvim require nvim-web-devicons for file icons
-	MiniIcons.mock_nvim_web_devicons()
+	icons.mock_nvim_web_devicons()
 
 	-- mini.pairs
 	require("mini.pairs").setup()
