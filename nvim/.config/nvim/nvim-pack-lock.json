@@ -60,10 +60,6 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
-    "projektgunnar.nvim": {
-      "rev": "373a67e0669de283b21e202d9aea7875aa575faa",
-      "src": "https://github.com/jesperlundberg/projektgunnar.nvim"
-    },
     "roslyn.nvim": {
       "rev": "13103877cd3adcc395e80740fa5de104457eb22b",
       "src": "https://github.com/seblyng/roslyn.nvim"
@@ -71,10 +67,6 @@
     "snacks.nvim": {
       "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
       "src": "https://github.com/folke/snacks.nvim"
-    },
-    "tiny-code-action.nvim": {
-      "rev": "91a9c32228e9a7761d241023d9ebb9d11d8fb10d",
-      "src": "https://github.com/rachartier/tiny-code-action.nvim"
     },
     "tiny-inline-diagnostic.nvim": {
       "rev": "6e8ced487784ddc1e2dabf58a379b3d84b333b16",
