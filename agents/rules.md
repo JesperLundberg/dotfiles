@@ -30,6 +30,15 @@
 - Never combine unrelated operations into a single shell command.
 - Avoid chaining destructive commands.
 
+## Tool selection
+
+- Prefer dedicated tools over shell commands whenever available.
+- Use the Developer `tree` tool for directory listings and project structure.
+- Use the Developer `edit` tool for targeted file changes.
+- Use the Developer `write` tool for creating new files.
+- Use the Analyze extension for code structure analysis when appropriate.
+- Use shell only when no suitable dedicated tool exists, or when executing commands is necessary (e.g. builds, tests, git operations).
+
 ## Comments
 
 - Comments explain what the code can't say, such as why, constraints, and trade-offs. Never comment what the code does.
