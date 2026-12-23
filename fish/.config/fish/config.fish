@@ -16,8 +16,6 @@ set -g theme_display_git_branch yes
 # Set environment variable
 set -gx EDITOR nvim
 
-thefuck --alias | source
-
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
 set -gx DOTNET_ROOT /usr/local/share/dotnet
