@@ -11,3 +11,13 @@ set -g theme_display_git_branch yes
 set -gx EDITOR nvim
 
 thefuck --alias | source
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+set -gx DOTNET_ROOT /usr/local/share/dotnet
+fish_add_path /usr/local/share/dotnet
+
+export PATH="$HOME/.local/bin:$PATH"
+
+# Hermes Agent command
+fish_add_path "$HOME/.local/bin"
