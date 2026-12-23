@@ -68,5 +68,9 @@ Fixes #482
 - Never commit secrets, build artifacts, or unrelated files. Warn the user if found.
 - Do not amend, rebase, force-push, or push unless explicitly asked.
 - Do not skip hooks (`--no-verify`). If a hook fails, fix the cause and create a new commit.
-- If the working tree contains unrelated or ambiguous changes, show the proposed commit plan and ask before committing.
+- If the working tree contains unrelated changes that split cleanly by file or topic (the user is happy with this), commit them as separate commits without asking. Show the plan and ask only when the grouping is genuinely ambiguous.
+- "Commit and push" is explicit consent to push: run a plain `git push` once, after all commits, and never force.
+- Run each git command separately (stage, commit, push) rather than chaining them.
+- Before switching branches, `git stash` unrelated uncommitted edits and pop them on the original branch afterwards. Never chain `checkout` and `merge` with `&&`.
 - If there is nothing to commit, say so.
+- For syncing `main` into the lean `tinyConfig` branch of ~/dotfiles, use `dotfiles-tinyconfig-sync`.
