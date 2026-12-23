@@ -70,7 +70,8 @@ Fixes #482
 - Do not skip hooks (`--no-verify`). If a hook fails, fix the cause and create a new commit.
 - If the working tree contains unrelated changes that split cleanly by file or topic (the user is happy with this), commit them as separate commits without asking. Show the plan and ask only when the grouping is genuinely ambiguous.
 - "Commit and push" is explicit consent to push: run a plain `git push` once, after all commits, and never force.
-- Run each git command separately (stage, commit, push) rather than chaining them.
+- Run each git command separately (stage, commit, push) rather than chaining them. Exception: `git commit` followed by `git status`/`git log` to report the result is fine.
+- Mixed hunks in one file: write the filtered patch to $TMPDIR with the execute_code tool (header lines + the wanted `@@` hunk, ending with a newline), then `git apply --cached` it; stage the remaining files with explicit paths.
 - Before switching branches, `git stash` unrelated uncommitted edits and pop them on the original branch afterwards. Never chain `checkout` and `merge` with `&&`.
 - If there is nothing to commit, say so.
 - For syncing `main` into the lean `tinyConfig` branch of ~/dotfiles, use `dotfiles-tinyconfig-sync`.
