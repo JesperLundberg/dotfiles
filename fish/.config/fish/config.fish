@@ -18,6 +18,3 @@ set -gx DOTNET_ROOT /usr/local/share/dotnet
 fish_add_path /usr/local/share/dotnet
 
 export PATH="$HOME/.local/bin:$PATH"
-
-# Hermes Agent command
-fish_add_path "$HOME/.local/bin"
