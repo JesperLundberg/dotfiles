@@ -20,7 +20,7 @@ Create atomic commits: each commit is one logical change, and its message explai
    - Each commit must leave the project in a working state (builds, tests pass).
 3. **Stage only what belongs to one commit**
    - Use `git add <paths>` for whole files.
-   - When a file has mixed changes, stage hunks: `git add -p <file>`. If interactive mode isn't possible, build a patch and use `git apply --cached`.
+   - When a file has mixed changes, stage hunks: `git add -p <file>`. If interactive mode isn't possible, build a patch and use `git apply --cached`: save `git diff <file>` to a scratch file, keep the header plus only the wanted `@@` hunks (split with a regex on `^@@ `), then `git apply --cached <patch>`. Hunks must not overlap, otherwise the second commit's context won't match.
    - Never use `git add -A` or `git add .` unless every change belongs to the one commit.
 4. **Verify what's staged**: `git diff --staged`. Confirm it contains exactly one logical change and no stray debug code, secrets, or unrelated files.
 5. **Commit** with a message in the format below. Use multiple `-m` flags or a heredoc for the body.
