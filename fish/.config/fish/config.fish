@@ -1,6 +1,10 @@
 if status is-interactive
     # Commands to run in interactive sessions can go here
-    zoxide init fish | source
+    if type -q zoxide
+        zoxide init fish | source
+    else
+        echo "config.fish: 'zoxide' is not installed (needed for z/zi and the sesh import)" >&2
+    end
     abbr -a ts 'sesh frecency import zoxide >/dev/null; sesh picker -t -c -z --icons'
 end
 
