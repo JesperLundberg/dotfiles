@@ -13,8 +13,8 @@ The repo is expected to live at `~/dotfiles`.
     stow fish tmux nvim kitty    # pick the packages you want
 
 Stow creates symlinks, so editing a file in either place edits the repo.
-Packages: `agents`, `codecompanion`, `fish`, `goose`, `hermes`, `i3`, `ideavim`,
-`kitty`, `nvim`, `ranger`, `tmux`.
+Packages: `agents`, `fish`, `goose`, `hermes`, `i3`, `ideavim`, `kitty`, `nvim`,
+`ranger`, `tmux`.
 
 Branches: `main` is the full setup, `tinyConfig` is a lean variant.
 

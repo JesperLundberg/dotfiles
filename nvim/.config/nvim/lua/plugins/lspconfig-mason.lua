@@ -44,7 +44,6 @@ function M.setup()
 		callback = function()
 			vim.opt_local.autocomplete = vim.bo.buftype == ""
 				or vim.bo.buftype == "acwrite"
-				or vim.bo.filetype == "codecompanion"
 		end,
 	})
 
