@@ -1,5 +1,7 @@
 if status is-interactive
     # Commands to run in interactive sessions can go here
+    zoxide init fish | source
+    abbr -a ts 'sesh frecency import zoxide >/dev/null; sesh picker -t -c -z --icons'
 end
 
 # Settings for theme
